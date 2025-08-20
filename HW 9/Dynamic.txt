@@ -1,0 +1,3 @@
+You would have to maintain a balanced ordered set of existing building height. For each new permit height h do a predecessor lookup in O(log n) to find the next‐shorter building 
+ than you could output that value alongside h, then insert h into the set. 
+ This would give an overall runtime of log(n+q) and  would use Θ(n+q) space. 
